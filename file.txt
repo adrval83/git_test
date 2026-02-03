@@ -2,3 +2,4 @@ Criacao ficheiro git
 <<<<<<< HEAD
 linha de conflito resolvido
 
+Test nova linha pra remote 
