@@ -1,2 +1,4 @@
 Criacao ficheiro git 
-linha principal conflito 
+<<<<<<< HEAD
+linha de conflito resolvido
+
