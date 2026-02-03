@@ -3,3 +3,4 @@ Criacao ficheiro git
 linha de conflito resolvido
 
 Test nova linha pra remote 
+nova linha do remote para o local
