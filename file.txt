@@ -1,1 +1,2 @@
 Criacao ficheiro git 
+linha de conflito 
